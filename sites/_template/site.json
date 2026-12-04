@@ -1,0 +1,12 @@
+{
+  "slug": "{{SLUG}}",
+  "name": "{{NAME}}",
+  "url": "https://example.com",
+  "role": "sandbox",
+  "host": "xcloud",
+  "xcloud_site_id": "",
+  "secret_name": "",
+  "plugin_versions": { "etch": "", "acss": "", "blueprint": "", "suite": "" },
+  "licenses": { "etch": "pending", "acss": "pending" },
+  "notes": "No secrets, passwords or license keys in this file. licenses = pending | active."
+}
